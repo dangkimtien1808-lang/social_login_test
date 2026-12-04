@@ -8,3 +8,4 @@ sessions/
 feed_logs/
 *_session.json
 *_fail*.png
+diagnostics/
